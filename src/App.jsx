@@ -8,6 +8,7 @@ import Performance from './pages/Performance'
 import Operar from './pages/Operar'
 import Lancar from './pages/Lancar'
 import Admin from './pages/Admin'
+import Arkadi from './pages/Arkadi'
 import Acesso from './pages/Acesso'
 import Financeiro from './pages/Financeiro'
 import EsqueceuSenha from './pages/EsqueceuSenha'
@@ -58,6 +59,7 @@ function AppRoutes() {
       {/* a Área do aluno agora é do Trader Positivo; links antigos voltam para o sistema */}
       <Route path="/aluno"       element={<Navigate to="/" replace />} />
       <Route path="/admin"       element={<AdminOnly><Admin /></AdminOnly>} />
+      <Route path="/arkadi"      element={<AdminOnly><Arkadi /></AdminOnly>} />
       <Route path="*"            element={<Navigate to="/" replace />} />
     </Routes>
   )

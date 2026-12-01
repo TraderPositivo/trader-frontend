@@ -1,0 +1,12 @@
+// Deploy automático: git push → Cloudflare Pages reconstrói e publica.
+// Para publicar na mão: npx wrangler pages deploy dist --project-name gesrisk
+{
+  "name": "gesrisk",
+  "compatibility_date": "2026-10-01",
+  "build": {
+    "command": "npm run build"
+  },
+  "assets": {
+    "directory": "./dist"
+  }
+}

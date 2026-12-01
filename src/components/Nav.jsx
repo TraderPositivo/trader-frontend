@@ -43,7 +43,10 @@ export default function Nav({ janelaBadge }) {
     { to: '/lancar',      label: '✏️ Lançar', lancar: true },
     { to: '/financeiro',  label: '$ Financeiro' },
     { to: '/config',      label: '⚙ Config' },
-    ...(user?.role === 'admin' ? [{ to: '/admin', label: '⚡ Sistema', admin: true }] : []),
+    ...(user?.role === 'admin' ? [
+      { to: '/arkadi', label: '🛡️ Arkadi', admin: true },
+      { to: '/admin',  label: '⚡ Sistema', admin: true },
+    ] : []),
   ]
 
   const mobileBottomLinks = [
